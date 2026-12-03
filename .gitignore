@@ -31,3 +31,8 @@ dist-ssr
 
 # Netlify
 .netlify
+
+# Screenshots e testes
+screenshot-*.png
+test-*.mjs
+screenshots.mjs
